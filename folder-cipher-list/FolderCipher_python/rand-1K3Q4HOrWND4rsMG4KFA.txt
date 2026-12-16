@@ -1,0 +1,1 @@
+{"authTag":"/4mFzLgEpGv3LTmnJgUwPg==","cipher":"AES-256-GCM","ciphertext":"wqZzAIEwggdTcHKTxL31L7WcpJYRhVlryaVmZ0oiko0GtiX+vlncVL6O/APxTqIv+x5NpcefNHQ=","format":"encrypted-file-envelope-v1","iterations":600000,"kdf":"PBKDF2-HMAC-SHA-256","nonce":"d3x0FMBTbhuegQX5","salt":"qkCS/Xq4WSAaRTT4KmGsfQ==","version":1}
