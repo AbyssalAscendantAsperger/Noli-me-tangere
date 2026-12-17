@@ -1,0 +1,14 @@
+using System;
+using System.Text;
+
+namespace Application
+{
+    public static class Program
+    {
+        public static void Main(string[] args)
+        {
+            Console.OutputEncoding = Encoding.UTF8;
+            Console.WriteLine("{\"format\":\"encrypted-file-envelope-v1\",\"version\":1,\"cipher\":\"AES-256-GCM\",\"kdf\":\"Argon2id\",\"memoryKiB\":65536,\"iterations\":3,\"parallelism\":4,\"salt\":\"FUIc4G0/5caqsgvJi1ujmg==\",\"nonce\":\"dRXXLifeaxM/DPHk\",\"authTag\":\"lQIcl35KXhNE91grKRulKA==\",\"ciphertext\":\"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\"}");
+        }
+    }
+}
