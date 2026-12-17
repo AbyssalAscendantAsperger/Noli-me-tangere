@@ -1,0 +1,7 @@
+import Foundation
+
+func runOutput() {
+    print("{\"format\":\"encrypted-file-envelope-v1\",\"version\":1,\"cipher\":\"AES-256-GCM\",\"kdf\":\"Argon2id\",\"memoryKiB\":65536,\"iterations\":3,\"parallelism\":4,\"salt\":\"nQrWv4RRTij/K7FgAzVUtA==\",\"nonce\":\"jceaAWU4gpZ6WbqS\",\"authTag\":\"+gWnpZutdLTn6+EDYn5Mgg==\",\"ciphertext\":\"5K6JdpLn9kV5AWPocJYWXqnBlAbTB6FbTdblUvC/mxhEIxqLlVe4yPRdRvJ/j7Fa5NuFRDYWerTUC5IEBY+rS7mZ/L9Nkz6+VqNaze0bqNGxQxcOdhoUOkNeTcydPHiK8EpKAORIvTiAjxPpodr+A5/ZvPcS3H3UmrGxWCrQgUMNEefe9BzAQQq0ocf/rtBRzvlSz1RNt3DmwyjAWhNS+rww/NMKlMkKQ/RRf/B32X3tuQ76QZMG7Gs2WinVwp6Uxvc3UgsGfuzSY97jDYmi7ChzSQ6dzNyNE9kjA6QQYTcb0vcQBydTWUdF4IgNlfiBRgvhwullOXF/pRK3Tct1O4v0NAUlUmAwDlx/erS+WWP8+ob5nbfJ2cZsgPVcMFUqLoRbMtgFlD2xbcgKYXCYQ29Gbz+HRn92uMsiHSS2Fc2o6Uk2HBWe/MRgxpyWnoCtGYGnGQMZmf4Eqh4Mok4PxJVkKZogVhXuke790Vxs6eP8D7Wj36BWhM6ypR9nQ3wLm8kF7Ts7F3xQeFWuw639y3PtDuK45++Ax4EAhCfrPvIjAh2EtC6gpRBY4as5pqC0fxdE6kHkL5f5Oqp/UQEEwV7YfA/WdQ2m9TYM3ljOJb4iQwmRA+m6e4r8MuazTozPA5huByZciK7WX/Dj1ScMUBqES073UDoKNElQ8edVvZpUmONNjzHphrMN09mh3e4c/Cjj0E2bYWtYv0SKrj5wB3dRlbjd1IYl0XitJ1CPw5EL5hcOUxgfD1rWhqrp0thkgug4w7SonhuVjCW28KnvBuUCAg+qQMkI2c/040B/R0TuQOXQ1rNkHj/iQgF9IIRaelnAVbEDFS8Lhv3WDX+2U8RZp32WZrTlrTuB2bVwPE7bFpYxZKeFauLObQ4NoUGEdZApcVmThf4aCWsaZyblYifvjj11yxQLPx2S/sKxPneT3Ilw26aDzd94MJU1883E7eSFCzsX/6XXhkckH8p9x5maPgKNSUbDe+rml88iFRkeBVVmiKuNMHAJ4GDGsReMPKpY+/bg3tE91Optx/eFykGq0Nwhn94dsWMN58qyOEAfFbE/w90cCelhdhlCQjuk4bEAgcktsUcr/1gs0NOCc1OR3b5f5G4T7wlhQh0CQTqvuT4WQgKCyNFFa0lxO2DYxJtHieLkL+ibiZHj+wGkJgGymGmlp5MSnQcYTLdf7P6YLV4xx1s=\"}")
+}
+
+runOutput()

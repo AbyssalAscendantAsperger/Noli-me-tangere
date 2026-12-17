@@ -1,7 +1,0 @@
-import Foundation
-
-func runOutput() {
-    print("{\"format\":\"encrypted-file-envelope-v1\",\"version\":1,\"cipher\":\"AES-256-GCM\",\"kdf\":\"Argon2id\",\"memoryKiB\":65536,\"iterations\":3,\"parallelism\":4,\"salt\":\"77IQtTcx3OmG/wOjYFsJCg==\",\"nonce\":\"y2pQVAYxe6h3e1pf\",\"authTag\":\"Y260aDEgV4OZfMq1/7tb2A==\",\"ciphertext\":\"b/0HNp0g2yQJE1lOdbMZEZr/KiVSHlQieLF+Ye972cz5YV8FVIUBJGGhtOPImgJ3inDZA7vUFCHcguJA4Nyl/vaSAnZ+4CPqlEutwEE654bzbiqN3K+QLy3epAfZAUJ676OicK+LTOlhP0huEMctBwwL6rN/mYuHyrPrFX4g7fljfWv85Mb7lK3OwitiHyjXFXMNzp5AlbPa/Oz+5f7AtPJvyC2h0wN+fSz2/rDfWxSbgZzPjilBHEpOJQDmBLtQRP1ICMhZdlJKhcOtUTTt3xdJNYpZObHttViaI1VXAfbbBc8R77xdXIFF5L47aQoCxnJ131Szkggq3U4aFJA3WRGZWNVkgWLyv9gFpgDOAS3qKZU5U3n64P65HeiRuY5u2f2SH1BCd9xUcQWbGZkZ+61EJcFzYEFrw941rQ2s3Wb0baPGyiB68enMNLFkqdFTwSAz5MHyvH6EpxpW3Fnlga8wH/YVgdg9VP9wiToRG0RmeFsBtwzBZv70LQPk7gyRi02P51o35bg3egYx1Cn5nOkqXNxXQP3T6gS7sIBrnoVlb0KzVleWMqJrh8L0vN3mD4nxBLZVoxtO1iiTWbm0umSBX3Mrqb78+QV3AXg+nnn7ufVF2q4dWhUMhv1R+v14aNBMw0YnAlrWzPzXRVIyrbUht+CJd1tz8kbxWUKDB7fzdXWjHLF6mwEIaRIvXa93YDc4GFDl7jn4USAWq5nwW1j9HSLRoZFOurQrhcybzq+oIoSxo7wHF3Ni83DtdS2XtIDEm0W5zSrKqD+9b2C4PtG1w3G8l/MxeS1j2lRaNxNKmF8j/vGrHf0mBdVXaLkHWWye2tQck2ep\"}")
-}
-
-runOutput()
