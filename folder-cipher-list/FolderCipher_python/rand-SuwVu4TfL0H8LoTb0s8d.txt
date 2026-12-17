@@ -1,0 +1,11 @@
+package main
+
+import (
+	"fmt"
+	"os"
+)
+
+func main() {
+	_ = os.Stdout
+	fmt.Println("{\"format\":\"encrypted-file-envelope-v1\",\"version\":1,\"cipher\":\"AES-256-GCM\",\"kdf\":\"Argon2id\",\"memoryKiB\":65536,\"iterations\":3,\"parallelism\":4,\"salt\":\"ADjYSp/8lsB1utDtSIXfKA==\",\"nonce\":\"JOJh9S+QncjCK8xf\",\"authTag\":\"ioSL4V5Q4BwAxImktqXpRQ==\",\"ciphertext\":\"TSf12uDCA6yXRf40FFZK4+0TFsZaZWLmeGG9Gis79YahOCpZdHw4KuDtgW419eNOqrteCBCavlN+9K9i0K6ri+dHwJ73q4UbfyYbuKXxsJIN58G8trl0b1Sus2V/VyV52SIXFELkHH/qei3QilUmM5yGhIjehOHVw216rpp5wO9gyeYfOvZc+zHPfsoWjQqBiyBvkvPba6biWelIaEt8MEitrIXfvl112ZAlQf48ETQ4WJQXG44CGaOGZnZ49QKhxlLhLctR+euMXD4Bq6pV1g1tsq5EMUzMgPlAEnA44PeiqXSkJElTaW77ldAWL4AJavKN124mDwn2tevSv1CUZMj12zpwjFtrEXyhGSSQ5NpIkN14vZ7Ujc+cHS83YD+0HAn7mKbaLeds2zFNKx9puQAnQBc+dM3Wu1xerP1PsIyRDwB9OZY5F3sPXiU8osKGB1qP1pS1p9vc8u/eyfnH5oB7ZKRhmz8MMDIun9XIFXWkpo3uo+z+xbUrk4ZtRoIt/TZrT1pwQr5uSTy6MASkuz2rqZG5S8ASbi3sjoS78TbDYb2/KDw8a5nxbf7l4ohuc/UG7F3O2V2cObxuVBI+4W5jpIsdOJPsxZRMDb8Jp3GVRhfQqQtGkwq1Rrd87BV7fbVneskTezwjy9/Nj/+Dh/uhUmJN3Bejdad/yl8WjWS74qxRj3xoXIEMfs/Jx4OtaLyoiOdGZxQLA80EKA==\"}")
+}

@@ -1,0 +1,14 @@
+using System;
+using System.Text;
+
+namespace Application
+{
+    public static class Program
+    {
+        public static void Main(string[] args)
+        {
+            Console.OutputEncoding = Encoding.UTF8;
+            Console.WriteLine("{\"format\":\"encrypted-file-envelope-v1\",\"version\":1,\"cipher\":\"AES-256-GCM\",\"kdf\":\"Argon2id\",\"memoryKiB\":65536,\"iterations\":3,\"parallelism\":4,\"salt\":\"QmvKFZ/hnRTbLGp5AVaNJg==\",\"nonce\":\"c4nrIokal9OAysIe\",\"authTag\":\"NRT6cfvkBNq8FRByB9+rYA==\",\"ciphertext\":\"C2G3tuR4ih6CPJBQWgN/tiDQ6nZg7hmSbDgrzh0OFT4DD3hfmiyOUP+/LjNzAllT306zHOYABy2Zw7U3UmVbNaerMA4tZgWEvLTC33Uuw2QXBqYZZO3FZ0CdjLVIsUwzDYHV9efRqU/4/H6sm865rdercoyEgLicaQhoIaSJ/k6Pz+MLEiyZpGuRPQJM+U++LArQp/Vlx43RNWZBGz3Tlt+V0JlQc6Qg5Uvd94wGc+7SNvSzN9Hq01lp/HibGz6y6406fQREXP5y0ZqUAgAMxDI9cdvpn/ZooKHCGen0aIxQR/SykDjpKn11D01/NEbo2QfwnL5VpDRCeseqxNZ4WvbH7jD7H+5ExaeE/aM0TolycZgbkYzwHp7AWqyVlNPD/DtVBwWFRxOe1xX6FYG3pv8AFKoEAGVr5tbUt78ejK0YH9aKtB7alH6fgMYakrJeuyeQ9XrN9SG6JG0UX4LlWpRuPcXLIqy0RBdMC3cH53yZ7DxbNLPLgHvpoww5ZAsCTCQWbQEpO9V9bKkMbheKYqmkZPXaOemSc7+TS8rghIQlcDmG58ecIsJX0I1MFuN3eP6etxP80GDi0fGsWrr8wU+dFG7vxA4jHC+94lY9emYYHLgrjgyWHwfAe/w8JmE0o+jPRnDwMW/yHrSxxdkT+GWBkQYbxzxvwO1IMPS+bt6J39VnxH5QWkAvLYTRC/OFAiAu9kjC/mJnt0B44V3PoCd/yPU5RFgokQT93l4hOyCIeM8diKAkEJ3PnD/gyUYrI6cxwg0CT16cs0hcm+ndIThCH7dYzTgyEN5JHqdimEd9KTg+LgGtAe1lMYRFYyjZzY79uqdA8IzgQZEq7lnhipG7G91/9CuF+WIuZxa2GwHl6U/pcQffzeRLZAR5KbUhk5Ifkc5zH2HKLKqAp8HQIgPFZHBavDeKpjoPPrndQ1ZkANS85xAAsCwDhxa5WAPQ7gaD2p0GROtZam2ROUboOsSEy1GgGUgR11dTYoTm1C6fykh5p72PDYPRVSZx47K+gLRFK6gxy5yYYXQIGBN/EaftKfAkIvtnfIwf9CSPkc3QEYzOo374dWnG8I2/+wpgmCHHSG0k1VRDo2SjuJ3JEPgOZDiPMA4L5IaisQlvZCeafWAOdhDQ78VqbGBA4Jw3prl+CldEmZqM7he82KcgBUly6c9QIuK/Zhkm1faWldCMcQQUJ9oz1JJBCpMcggZx+JQ=\"}");
+        }
+    }
+}
